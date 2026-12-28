@@ -1,0 +1,11 @@
+.wrap {
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.wrap p {
+  color: var(--muted);
+}

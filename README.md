@@ -1,17 +1,28 @@
 # Portfolio
 
-My personal portfolio website: a single page with my skills, education and projects.
+My personal portfolio: https://sumaiya-akter-roshni.vercel.app
 
-## Features
-
-- Responsive layout with a mobile menu
-- Project cards that can be filtered by type
-- Scroll and typing animations
+Built with Next.js, React and TypeScript. Styling is plain CSS with CSS Modules, and there are no UI libraries.
 
 ## Run it
 
-Download or clone the repository and open `index.html` in a browser. Nothing to install.
+```bash
+npm install
+npm run dev
+```
 
-## Built with
+Then open http://localhost:3000. Run `npm run typecheck` and `npm run build` before pushing.
 
-HTML, CSS and JavaScript, with no libraries. Fonts come from Google Fonts.
+## Setting
+
+`NEXT_PUBLIC_CONTACT_EMAIL` is the address shown in the contact section. Set it in `.env.local` for local work and in
+the Vercel project's environment variables for the live site. Without it, the contact section shows LinkedIn and GitHub only.
+
+## Where things are
+
+| Path | What it holds |
+|---|---|
+| `content/profile.ts` | All text: skills, projects, education, research. Edit this to update the site |
+| `components/` | One component per section, plus shared pieces |
+| `app/globals.css` | Design tokens for the light and dark themes |
+| `public/assets/` | The resume that the download button serves |

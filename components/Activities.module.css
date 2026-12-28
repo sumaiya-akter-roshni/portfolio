@@ -1,0 +1,31 @@
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) clamp(2rem, 5vw, 4rem);
+}
+
+.groupTitle {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+}
+
+.list li {
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+
+.itemTitle {
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 48rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

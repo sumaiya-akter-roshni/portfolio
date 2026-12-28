@@ -1,0 +1,114 @@
+.panel {
+  position: relative;
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.request {
+  font-family: var(--font-mono), monospace;
+  font-size: var(--text-sm);
+}
+
+.method {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.drivers {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.driver {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.125rem var(--space-3);
+  padding: 0.875rem 1rem;
+  border-radius: 8px;
+  background: var(--bg);
+  transition: background-color 260ms var(--ease);
+}
+
+.driver[data-tone='win'] {
+  background: var(--accent-soft);
+}
+
+.driver[data-tone='lose'] {
+  background: var(--conflict-soft);
+}
+
+.driverName {
+  font-weight: 600;
+}
+
+.status {
+  font-family: var(--font-mono), monospace;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.driver[data-tone='win'] .status {
+  color: var(--accent);
+}
+
+.driver[data-tone='lose'] .status {
+  color: var(--conflict);
+}
+
+.detail {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
+
+.ride {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-3);
+  padding-inline: 1rem;
+  font-size: var(--text-sm);
+}
+
+.rideStatus {
+  font-family: var(--font-mono), monospace;
+}
+
+.live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.run {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: transparent;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: border-color 160ms var(--ease);
+}
+
+.run:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.run:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+
+.caption {
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-sm);
+}
