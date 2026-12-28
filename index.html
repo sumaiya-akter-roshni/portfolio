@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sumaiya Akter Roshni — Portfolio</title>
+  <title>Sumaiya Akter Roshni — Full-Stack Developer &amp; CSE Student</title>
+  <meta name="description" content="Portfolio of Sumaiya Akter Roshni, a final-year CSE student at AIUB who builds full-stack web applications with ASP.NET Core, NestJS and Next.js." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'"
@@ -757,6 +758,14 @@
       .about-cards { grid-template-columns: 1fr; }
       .hero-stats { gap: 20px; }
     }
+
+    /* ── Photos, research, visible project links ── */
+    .hero-avatar img, .about-img-card img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .about-img-card img { position: absolute; inset: 0; }
+    .about-img-label { z-index: 1; }
+    .project-links { display: flex; gap: 16px; margin-top: 12px; font-size: 13px; font-weight: 600; }
+    .project-links a, .contact-item-text a { color: var(--accent2); overflow-wrap: anywhere; }
+    .project-links a:hover, .contact-item-text a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
@@ -771,6 +780,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Background</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#contact" class="nav-cta">Hire Me</a></li>
       </ul>
       <div class="hamburger" id="hamburger" onclick="toggleMenu()">
@@ -783,6 +793,7 @@
     <a href="#skills" onclick="toggleMenu()">Skills</a>
     <a href="#experience" onclick="toggleMenu()">Background</a>
     <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#research" onclick="toggleMenu()">Research</a>
     <a href="#contact" onclick="toggleMenu()">Contact</a>
   </div>
 </nav>
@@ -805,23 +816,25 @@
           <span id="typed-text"></span><span class="cursor"></span>
         </p>
         <p class="hero-desc">
-          Computer Science student at AIUB, building web applications and APIs with
-          C# / ASP.NET Core and TypeScript.
+          Final-year Computer Science &amp; Engineering student at AIUB. I build full-stack web
+          applications with ASP.NET Core, NestJS, Next.js and TypeScript.
         </p>
         <div class="hero-btns">
           <a href="#projects" class="btn btn-primary">
             <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             View My Work
           </a>
-          <a href="#contact" class="btn btn-outline">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            Get In Touch
+          <a href="assets/Sumaiya_Akter_Roshni_Resume.pdf" class="btn btn-outline" download>
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            Download CV
           </a>
         </div>
         <div class="hero-socials">
           <a href="https://github.com/sumaiya-akter-roshni" target="_blank" title="GitHub">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
           </a>
+          <a href="https://www.linkedin.com/in/sumaiya-akter-roshni-a08820395" target="_blank" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.55h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4z"/></svg></a>
+          <a href="mailto:sumaiyaakterroshni184@gmail.com" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7L22 7"/></svg></a>
         </div>
       </div>
 
@@ -829,9 +842,7 @@
         <div class="hero-avatar-outer">
           <div class="hero-avatar-ring"></div>
           <div class="hero-avatar">
-            <div class="hero-avatar-placeholder">
-              <span style="font-size:72px;font-weight:800;color:#fff;">SAR</span>
-            </div>
+            <img src="assets/profile.jpg" alt="Portrait of Sumaiya Akter Roshni" width="800" height="1000" />
           </div>
           <div class="hero-float-badge badge-proj">
             <svg width="16" height="16" fill="none" stroke="#7c5cfc" stroke-width="2" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
@@ -855,12 +866,10 @@
 
       <div class="about-img-wrap fade-up">
         <div class="about-img-card">
-          <div class="hero-avatar-placeholder">
-            <span style="font-size:72px;font-weight:800;color:#fff;">SAR</span>
-          </div>
+          <img src="assets/deans-award.jpg" alt="Sumaiya Akter Roshni receiving a Dean's List certificate at AIUB" width="800" height="903" loading="lazy" />
           <div class="about-img-label">
-            <strong>AIUB</strong>
-            <span>CSE Student</span>
+            <strong>Dean's List</strong>
+            <span>AIUB, two semesters</span>
           </div>
         </div>
       </div>
@@ -871,12 +880,13 @@
           <h2 class="section-title">Turning Ideas into <span>Digital Reality</span></h2>
         </div>
         <p class="about-text">
-          I'm a Computer Science & Engineering student at American International University-Bangladesh (AIUB).
-          I work mostly on backend and full-stack web development.
+          I'm a final-year Computer Science &amp; Engineering student at American International University-Bangladesh (AIUB),
+          majoring in Software Engineering. I work mostly on backend and full-stack web development.
         </p>
         <p class="about-text">
-          My recent work covers data models, authentication, business rules and tests, on course projects,
-          team projects and a hackathon.
+          My recent work covers database design, authentication, transactions and tests, on team projects and hackathons.
+          I also do applied research: my first-author paper was presented at GAUIC 2025, and a paper I co-authored
+          has been accepted at ICEEICT 2027.
         </p>
 
         <div class="about-info-grid">
@@ -887,6 +897,14 @@
           <div class="about-info-item">
             <span class="label">University</span>
             <span class="value">AIUB, Bangladesh</span>
+          </div>
+          <div class="about-info-item">
+            <span class="label">CGPA</span>
+            <span class="value">3.84 / 4.00</span>
+          </div>
+          <div class="about-info-item">
+            <span class="label">Expected Graduation</span>
+            <span class="value">2027</span>
           </div>
           <div class="about-info-item">
             <span class="label">Availability</span>
@@ -920,12 +938,13 @@
         </div>
         <h3>Frontend Development</h3>
         <div class="skill-tags">
+          <span class="skill-tag">TypeScript</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Tailwind CSS</span>
           <span class="skill-tag">HTML</span>
           <span class="skill-tag">CSS</span>
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">TypeScript</span>
-          <span class="skill-tag">React</span>
-          <span class="skill-tag">Next.js</span>
         </div>
       </div>
 
@@ -934,16 +953,23 @@
         <div class="skill-group-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="#5ea8ff" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
         </div>
-        <h3>Backend & Database</h3>
+        <h3>Languages, Backend &amp; Database</h3>
         <div class="skill-tags">
           <span class="skill-tag">C#</span>
-          <span class="skill-tag">ASP.NET Core</span>
-          <span class="skill-tag">NestJS</span>
           <span class="skill-tag">Python</span>
-          <span class="skill-tag">FastAPI</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">C/C++</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">ASP.NET Core</span>
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">NestJS</span>
+          <span class="skill-tag">EF Core</span>
+          <span class="skill-tag">TypeORM</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">JWT</span>
           <span class="skill-tag">SQL Server</span>
           <span class="skill-tag">PostgreSQL</span>
-          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">MySQL</span>
         </div>
       </div>
 
@@ -952,12 +978,18 @@
         <div class="skill-group-icon">
           <svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
         </div>
-        <h3>Tools & Other Skills</h3>
+        <h3>Testing, Tools &amp; Data</h3>
         <div class="skill-tags">
-          <span class="skill-tag">Git & GitHub</span>
+          <span class="skill-tag">Git &amp; GitHub</span>
           <span class="skill-tag">Docker</span>
           <span class="skill-tag">Postman</span>
           <span class="skill-tag">Swagger</span>
+          <span class="skill-tag">xUnit</span>
+          <span class="skill-tag">Vitest</span>
+          <span class="skill-tag">Playwright</span>
+          <span class="skill-tag">scikit-learn</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">NumPy</span>
         </div>
       </div>
 
@@ -970,8 +1002,8 @@
   <div class="container">
     <div class="fade-up">
       <p class="section-label">// background</p>
-      <h2 class="section-title">Education & <span>Team Work</span></h2>
-      <p class="section-sub">What I am studying and the team projects I have worked on.</p>
+      <h2 class="section-title">Education &amp; <span>Hackathons</span></h2>
+      <p class="section-sub">What I am studying and the hackathons I have worked on.</p>
     </div>
 
     <div class="exp-layout">
@@ -990,7 +1022,7 @@
             <div class="timeline-card">
               <div class="timeline-title">BSc in Computer Science & Engineering</div>
               <div class="timeline-company">American International University-Bangladesh (AIUB)</div>
-              <div class="timeline-desc">Studying core CS fundamentals including algorithms, data structures, software engineering, web development, and AI/ML.</div>
+              <div class="timeline-desc">Major in Software Engineering, expected 2027. CGPA 3.84 / 4.00. Dean's List Honor Award for Fall 2024–25 and Spring 2025–26, with a semester GPA of 3.95.</div>
             </div>
           </div>
         </div>
@@ -1002,7 +1034,7 @@
           <div class="col-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="#5ea8ff" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
           </div>
-          Hackathon & Team Projects
+          Hackathons
         </h3>
         <div class="timeline">
           <div class="timeline-item">
@@ -1016,9 +1048,9 @@
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-card">
-              <div class="timeline-title">Bhorsha</div>
-              <div class="timeline-company">Ride-hailing backend · Team project</div>
-              <div class="timeline-desc">Worked on driver and vehicle APIs, the ride flow, shared-ride matching and breakdown handover.</div>
+              <div class="timeline-title">Nascenia AI Hackathon</div>
+              <div class="timeline-company">Bengali medical dialogue</div>
+              <div class="timeline-desc">Fine-tuned a Qwen2.5-1.5B language model for Bengali medical dialogue using LoRA/QLoRA.</div>
             </div>
           </div>
         </div>
@@ -1059,8 +1091,9 @@
             <span class="project-tag">SQL Server</span>
             <span class="project-tag">Next.js</span>
           </div>
-          <h3 class="project-title"><a href="https://github.com/sumaiya-akter-roshni/certificate-verification-platform" target="_blank" style="color:inherit;">Certificate Verification Platform</a></h3>
-          <p class="project-desc">Issues digitally signed certificates that anyone can verify by QR code. Course project, built in a team.</p>
+          <h3 class="project-title"><a href="https://github.com/sumaiya-akter-roshni/certificate-verification-platform" target="_blank" style="color:inherit;">CertVerify</a></h3>
+          <p class="project-desc">Live platform for issuing and verifying SSC/HSC certificates, built in a team. I designed the initial database schema and built REST APIs, two-factor login, a two-person approval workflow and ES256 signature checks.</p>
+          <div class="project-links"><a href="https://certificate-verification-iota.vercel.app/" target="_blank">Live demo</a><a href="https://github.com/sumaiya-akter-roshni/certificate-verification-platform" target="_blank">GitHub</a></div>
         </div>
       </div>
 
@@ -1074,11 +1107,12 @@
         <div class="project-body">
           <div class="project-tags">
             <span class="project-tag">NestJS</span>
-            <span class="project-tag">TypeScript</span>
             <span class="project-tag">PostgreSQL</span>
+            <span class="project-tag">Next.js</span>
           </div>
           <h3 class="project-title"><a href="https://github.com/ALPHAMAN-0/Bhorsha_Backend" target="_blank" style="color:inherit;">Bhorsha</a></h3>
-          <p class="project-desc">Backend for a ride-hailing and seat-sharing app for Dhaka. Team project.</p>
+          <p class="project-desc">Team ride-sharing platform. I built the Driver module: NestJS APIs for vehicles, ride acceptance and PIN-verified trips, row-level locking so two drivers cannot accept the same ride, and the Next.js driver app.</p>
+          <div class="project-links"><a href="https://github.com/ALPHAMAN-0/Bhorsha_Backend" target="_blank">GitHub</a></div>
         </div>
       </div>
 
@@ -1097,6 +1131,7 @@
           </div>
           <h3 class="project-title"><a href="https://github.com/ALPHAMAN-0/Intelligent_Fuel_Supply_Operations_Platfrom_Capable" target="_blank" style="color:inherit;">FuelOps</a></h3>
           <p class="project-desc">Predicts fuel stockouts and plans allocations on simulated data. Hackathon team project.</p>
+          <div class="project-links"><a href="https://github.com/ALPHAMAN-0/Intelligent_Fuel_Supply_Operations_Platfrom_Capable" target="_blank">GitHub</a></div>
         </div>
       </div>
 
@@ -1114,7 +1149,8 @@
             <span class="project-tag">scikit-learn</span>
           </div>
           <h3 class="project-title"><a href="https://github.com/sumaiya-akter-roshni/Shasroi_Bazar" target="_blank" style="color:inherit;">Shasroi Bazar</a></h3>
-          <p class="project-desc">Desktop app that tracks food prices in the Dhaka area and flags price spikes. Course project, built in a team.</p>
+          <p class="project-desc">Desktop app, first called BazarWatch BD, that tracks food prices in the Dhaka area, flags price spikes and finds the cheapest market. Course project, built in a team.</p>
+          <div class="project-links"><a href="https://github.com/sumaiya-akter-roshni/Shasroi_Bazar" target="_blank">GitHub</a></div>
         </div>
       </div>
 
@@ -1133,6 +1169,7 @@
           </div>
           <h3 class="project-title"><a href="https://github.com/sumaiya-akter-roshni/sprout-study-timer" target="_blank" style="color:inherit;">Sprout Study Timer</a></h3>
           <p class="project-desc">Focus timer with a plant that grows as you finish study sessions.</p>
+          <div class="project-links"><a href="https://github.com/sumaiya-akter-roshni/sprout-study-timer" target="_blank">GitHub</a></div>
         </div>
       </div>
 
@@ -1151,9 +1188,73 @@
           </div>
           <h3 class="project-title"><a href="https://github.com/sumaiya-akter-roshni/math-rush" target="_blank" style="color:inherit;">Math Rush</a></h3>
           <p class="project-desc">Timed mental math game with streaks, difficulty levels and saved best scores.</p>
+          <div class="project-links"><a href="https://github.com/sumaiya-akter-roshni/math-rush" target="_blank">GitHub</a></div>
         </div>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- ── RESEARCH & HONORS ── -->
+<section id="research" class="section">
+  <div class="container">
+    <div class="fade-up">
+      <p class="section-label">// research &amp; honors</p>
+      <h2 class="section-title">Research &amp; <span>Achievements</span></h2>
+      <p class="section-sub">Conference papers, awards and certificates.</p>
+    </div>
+    <div class="exp-layout">
+      <div class="exp-col fade-up">
+        <h3>Research</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-title">Satellite-Based Monitoring of Land Use Change and Its Effects on Biodiversity in Bangladesh</div>
+              <div class="timeline-company">GAUIC 2025 · Presented</div>
+              <div class="timeline-desc">First author and presenter.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-title">An Explainable and Leakage-Aware Machine Learning Framework for Probable PTSD Classification</div>
+              <div class="timeline-company">ICEEICT 2027 · Accepted</div>
+              <div class="timeline-desc">Co-author.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-col fade-up">
+        <h3>Honors &amp; Certificates</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-title">Dean's List Honor Award</div>
+              <div class="timeline-company">AIUB</div>
+              <div class="timeline-desc">Fall 2024–25 and Spring 2025–26.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-title">Google Data Analytics Professional Certificate</div>
+              <div class="timeline-company">Certificates</div>
+              <div class="timeline-desc">Also Kaggle certificates in Intro to Python and Pandas.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-title">AIUB Programming Contest 2024</div>
+              <div class="timeline-company">Top 30%</div>
+              <div class="timeline-desc">IEEE Student Member; participated in IEEE SPAVE 7.0.</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -1164,17 +1265,24 @@
     <div class="fade-up">
       <p class="section-label">// get in touch</p>
       <h2 class="section-title">Let's Work <span>Together</span></h2>
-      <p class="section-sub">I'm looking for a software engineering internship.</p>
+      <p class="section-sub">I'm looking for a software engineering internship in Dhaka from February 2027.</p>
     </div>
 
     <div class="contact-grid">
 
       <div class="contact-info fade-up">
         <div>
-          <h3>Find me on GitHub</h3>
-          <p>My code and project history are on my GitHub profile.</p>
+          <h3>Get in touch</h3>
+          <p>Email is the fastest way to reach me. My code is on GitHub.</p>
         </div>
         <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#7c5cfc" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7L22 7"/></svg></div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <div class="value"><a href="mailto:sumaiyaakterroshni184@gmail.com">sumaiyaakterroshni184@gmail.com</a></div>
+            </div>
+          </div>
           <div class="contact-item">
             <div class="contact-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="#5ea8ff" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -1195,11 +1303,13 @@
           </div>
         </div>
         <div>
-          <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">GitHub profile</p>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">Profiles</p>
           <div class="contact-socials">
             <a href="https://github.com/sumaiya-akter-roshni" target="_blank" class="contact-social" title="GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
             </a>
+            <a href="https://www.linkedin.com/in/sumaiya-akter-roshni-a08820395" target="_blank" class="contact-social" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.55h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4z"/></svg></a>
+            <a href="mailto:sumaiyaakterroshni184@gmail.com" class="contact-social" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7L22 7"/></svg></a>
           </div>
         </div>
       </div>
@@ -1242,8 +1352,8 @@
 
   /* ── Typed text effect ── */
   const roles = [
+    'Full-Stack Developer',
     'Backend Developer',
-    'Full Stack Developer',
     'CSE Student at AIUB'
   ];
   let ri = 0, ci = 0, deleting = false;
